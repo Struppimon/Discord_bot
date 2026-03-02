@@ -1,0 +1,33 @@
+Hey guys i hope you like your Bot :)
+
+#How do i add the Bot to my Server?
+    Best is you watch this video it explains to you what to do you can do it :D
+    https://www.youtube.com/watch?v=Oy5HGvrxM4o&t=107s
+    (add the bot as admin is required cause of the reading messages and create Threads thing)
+
+#How do i use the bot?
+    If the bot is added to your server it has 3 purposes
+    - Fetch all new Messages with attachments (only from admins not normal users)
+    - Download the full server (ATTENTION:: This will download ALL Message Attachments in ALL Book threats and categories so do it with care and some time)
+        - also it is required that the first message in a forum thread is the english version of the book (i hardcoded it so it will not detect other languages as FIRST VERSION)
+    - Upload all folders it downloaded before in the same structure category->genre->bookname (author) with the different languages as posts inside the thread
+
+    ##Fetching Data
+        - the fetching works automatically when a new message is posted from an admin with an attachment
+        - the bot will download the file and fill it based of category, genre, author, bookname and language (in that order where each is a directory)
+        - don't worry it will create all directories on your pc by itself
+
+    ##Download ALL
+        - you can trigger this by writing "!full_scan_and_download" into a text channel on your discord (any will work but you have to be an admin and the bot has to be in the channel to so i recommand to create a text channel only the admins can see and add the bot to it)
+        - this will go through each WHITELISTED category (right now its just fiction and nonfiction)
+        - in each category it goes through each forum and each thread in the forum and checks for messages with attachment and will download it
+        - the downloading works the same as the fetching so it also sorts the data based on information it gets from the thread name and so on
+        - also the first entry in a thread is considered as english version
+        - the following messages with books are seen as other languages and has to be marked with "German Version:" as first line in the comment like it is on the discord already
+            - if you post a message with "English Version:" it should work as well because it took the first word and set it as language
+
+    ##Upload all
+        - you can trigger this by writing "!FULL_BACKUP_UPLOAD" into a text channel on your discord (any will work, but you have to be an admin and the bot has to be in the channel to so i recommand to create a text channel only the admins can see and add the bot to it)
+        - this will go through each folder that is whitelisted (again only fiction and nonfiction are) in the directory the .exe is running in
+        - it will upload all files in the same structure as it downloaded them from the server to the server you posted the message in
+        - it will create categories, forums, threads and messages all by itself and add the data and descriptions to them the way it downloaded them (you can find/change the descriptions in the folders [Example] Fiction/Romance/DanBrown/The Secret of Secrets/English there is a description.txt ypu can edit if you want)
